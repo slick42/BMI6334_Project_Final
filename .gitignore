@@ -1,0 +1,19 @@
+# whitelist: ignore everything, then allow code only
+*
+!.gitignore
+!README.md
+!requirements.txt
+!*.py
+!*.ipynb
+!*.sh
+!pipeline/
+!pipeline/*.py
+!pipeline/*.sh
+# never commit data or outputs
+results/
+checkpoints/
+*.npy
+*.npz
+*.csv
+*.nii
+*.nii.gz

@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+matplotlib
+nibabel
+nilearn
+SimpleITK
+torch
+torchvision
+jupyter
